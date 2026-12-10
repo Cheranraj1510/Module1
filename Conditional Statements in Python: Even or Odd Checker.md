@@ -17,7 +17,7 @@ print("EVEN" if a % 2 == 0 else "ODD")
    
 
 ## Output
-Enter a number: 8\n
+Enter a number: 8
 EVEN
 
 ## Result
